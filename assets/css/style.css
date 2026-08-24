@@ -734,3 +734,322 @@ button{
   background-color: var(--text-color-light);
 }
 
+/*==================== MEDIA QUERIES ====================*/
+
+/* Para dispositivos pequeños */
+@media screen and (max-width: 350px){
+  .container{
+    margin-left: var(--mb-1);
+    margin-right: var(--mb-1);
+  }
+
+  .nav__menu{
+    padding: 2rem .25rem 4rem;
+  }
+
+  .nav__list{
+    column-gap: 0;
+  }
+
+  .home__content{
+    grid-template-columns: .25fr 3fr;
+  }
+
+  .home__blob{
+    width: 180px;
+  }
+
+  .skills__title{
+    font-size: var(--normal-font-size);
+  }
+
+  .formacion__data{
+    gap: .5rem;
+  }
+}
+
+/* Para dispositivos medianos */
+@media screen and (min-width: 568px){
+  .home__content{
+    grid-template-columns: max-content 1fr 1fr;
+  }
+
+  .home__data{
+    grid-column: initial;
+  }
+
+  .home__img{
+    order: 1;
+    justify-self: center;
+  }
+
+  .formacion__sections{
+    display: grid;
+    grid-template-columns: .9fr;
+    justify-content: center;
+  }
+
+  .contact__container,
+  .footer__container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 768px){
+  .container{
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  body{
+    margin: 0;
+  }
+
+  .section{
+    padding: 6rem 0 2rem;
+  }
+
+  .section__subtitle{
+    margin-bottom: 4rem;
+  }
+
+  .header{
+    top: 0;
+    bottom: initial;
+  }
+
+  .header,
+  .main,
+  .footer__container{
+    padding: 0 1rem;
+  }
+
+  .nav{
+    height: calc(var(--header-height) + 1.5rem);
+    column-gap: 1rem;
+  }
+
+  .nav__icon,
+  .nav__close,
+  .nav__toggle{
+    display: none;
+  }
+
+  .nav__list{
+    display: flex;
+    column-gap: 1rem;
+  }
+
+  .nav__menu{
+    margin-left: auto;
+  }
+
+  .change-theme{
+    margin: 0;
+  }
+
+  .home__container{
+    row-gap: 5rem;
+  }
+
+  .home__content{
+    padding-top: 5.5rem;
+    column-gap: 2rem;
+  }
+
+  .home__blob{
+    width: 270px;
+  }
+
+  .home__scroll{
+    display: block; 
+  }
+
+  .home__scroll-button{
+    margin-left: 3rem;
+  }
+
+  .about__container{
+    column-gap: 5rem;
+  }
+
+  .about__img{
+    width: 320px;
+  }
+
+  .about__description{
+    text-align: initial;
+  }
+
+  .formacion__tabs{
+    justify-content: center;
+  }
+
+  .formacion__button{
+    margin: 0 var(--mb-1);
+  }
+
+  .formacion__sections{
+    grid-template-columns: .6fr;
+  }
+
+  .footer__container{
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer__bg{
+    padding: 3rem 0 3.5rem;
+  }
+
+  .footer__links{
+    flex-direction: row;
+    column-gap: 1rem;
+    margin-left: 2.5rem;
+  }
+
+  .footer__socials{
+    justify-self: flex-end;
+  }
+
+  .footer__copy{
+    margin-top: 5rem;
+  }
+}
+
+@media screen and (min-width: 968px){
+  .footer__title{
+    font-size: 1.4rem;
+  }
+}
+
+/* Para dispositivos grandes */
+@media screen and (min-width: 1024px){
+  .header,
+  .main,
+  .footer__container{
+    padding: 0;
+  }
+  
+  .nav__list{
+    display: flex;
+    column-gap: 2rem;
+  }
+
+  .home__blob{
+    width: 370px;
+  }
+
+  .home__social{
+    transform: translateX(-6rem);
+  }
+
+  .contact__form{
+    width: 460px;
+  }
+
+  .contact__input{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1920px){
+  .change-theme{
+    font-size: 2rem;
+    margin-right: var(--mb-2-5);
+  }
+  body {
+    font-size: 2rem;
+  }
+  .section__title {
+    font-size: 2.6rem;
+  }
+  .section__subtitle {
+    font-size: 1.5rem;
+  }
+  .container {
+    max-width: 1280px;
+  }
+  .grid {
+    gap: 3rem;
+  }
+  .nav{
+    max-width: 1500px;
+  }
+  .nav__link{
+    font-size: 1.5rem;
+  }
+  .home__social-icon{
+    font-size: 2.25rem;
+  }
+  .home__scroll-mouse{
+    font-size: 2rem;
+  }
+
+  .home__scroll-name{
+    font-size: 1rem;
+  }
+  .home__scroll-arrow{
+    font-size: 2rem;
+  }
+
+  .button__icon{
+    font-size: 1.7rem;
+  }
+
+  .skills__icon,
+  .skills__arrow {
+    font-size: 3rem;
+  }
+  .skills__icon-2{
+    width: 3rem;
+  }
+  .skills__title {
+    font-size: 2rem;
+  }
+  .skills__name{
+    font-size: 1.5rem;
+  }
+  .skills__data {
+    width: 350px;
+  }
+  .skill-img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .formacion__button{
+    font-size: 2rem;
+  }
+
+  .formacion__icon{
+    font-size: 2rem;
+    margin-right: var(--mb-0-5);
+  }
+
+  .formacion__title{
+    font-size: 1.5rem;
+  }
+  .formacion__subtitle{
+    font-size: 1rem;
+  }
+
+  .contact__icon{
+    font-size: 2.5rem;
+  }
+
+  .contact__title{
+    font-size: 2rem;
+  }
+
+  .contact__subtitle{
+    font-size: 1rem;
+  }
+
+  .contact__label{
+    font-size: 1.5rem;
+  }
+
+  .footer__link{
+    margin-right: 30px;
+  }
+}
