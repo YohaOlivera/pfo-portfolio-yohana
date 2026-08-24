@@ -144,7 +144,10 @@ localStorage.setItem('selected-theme', getCurrentTheme());
 ```
 
 ### Diseño Responsive
-Se implementó una estrategia `Mobile First`, escalando progresivamente mediante *Media Queries*:
+El proyecto fue desarrollado considerando diferentes tamaños de pantalla.
+Se implementaron diferentes *Media Queries* para adaptar la interfaz desde dispositivos pequeños hasta pantallas de gran resolución.
+
+Algunos puntos de ruptura utilizados son:
 
 | Tamaño (`min-width` / `max-width`) | Dispositivo Objetivo |
 | :--- | :--- |
@@ -170,6 +173,22 @@ Toda la lógica de interactividad se maneja de forma nativa sin depender de fram
 3.  **Scroll Spy:** Detección de la sección visible en el viewport para resaltar el enlace correspondiente (`active-link`) en la navegación.
 4.  **⬆Scroll to Top:** Aparición dinámica de un botón flotante al superar cierto umbral de scroll (`show-scroll`).
 5.  **Smooth Scroll:** Desplazamiento fluido nativo configurado vía CSS (`scroll-behavior: smooth`).
+
+---
+
+## Efectos Hover y Transiciones
+Se incorporaron diferentes efectos visuales para proporcionar retroalimentación durante la interacción.
+
+Entre ellos:
+
+- Cambio de color en enlaces.
+- Cambio de color en botones.
+- Transformaciones en elementos.
+- Escalado de tarjetas de habilidades.
+- Sombras.
+- Rotación del indicador de los acordeones.
+- Transiciones en el menú responsive.
+- Animación visual del botón de scroll.
 
 ---
 
