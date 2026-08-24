@@ -21,7 +21,7 @@
 
 <br>
 
-[🌐 **Ver Demo**]() &nbsp;&nbsp;•&nbsp;&nbsp; [💻 **Ver Repositorio**]() &nbsp;&nbsp;•&nbsp;&nbsp; [👩‍💻 **Mi GitHub**](https://github.com/YohaOlivera)
+[🌐 **Ver Demo**](https://yohaolivera.github.io/pfo-portfolio-yohana/) &nbsp;&nbsp;•&nbsp;&nbsp; [💻 **Ver Repositorio**](https://github.com/YohaOlivera/pfo-portfolio-yohana) &nbsp;&nbsp;•&nbsp;&nbsp; [👩‍💻 **Mi GitHub**](https://github.com/YohaOlivera)
 
 </div>
 
@@ -315,7 +315,7 @@ Utilizado para la generación de avatares, ilustraciones y adaptación de recurs
 *Estudiante de Tecnicatura Superior en Desarrollo de Software*  
  **IFTS N.º 29**
 
-💻 [**GitHub**](https://github.com/YohaOlivera) | 🌐 [**Portfolio en vivo**]()
+💻 [**GitHub**](https://github.com/YohaOlivera) | 🌐 [**Portfolio en vivo**](https://yohaolivera.github.io/pfo-portfolio-yohana/)
 
 <br>
 
