@@ -315,7 +315,7 @@ Utilizado para la generación de avatares, ilustraciones y adaptación de recurs
 *Estudiante de Tecnicatura Superior en Desarrollo de Software*  
  **IFTS N.º 29**
 
-💻 [**GitHub**](https://github.com/YohaOlivera) | 🌐 [**Portfolio en vivo GitHub Page**](https://yohaolivera.github.io/pfo-portfolio-yohana/) [**Portfolio en vivo Vercel**](https://pfo1portfolioyohana.vercel.app/)
+💻 [**GitHub**](https://github.com/YohaOlivera) | 🌐 [**Portfolio en vivo GitHub Page**](https://yohaolivera.github.io/pfo-portfolio-yohana/) | [**Portfolio en vivo Vercel**](https://pfo1portfolioyohana.vercel.app/)
 
 <br>
 
